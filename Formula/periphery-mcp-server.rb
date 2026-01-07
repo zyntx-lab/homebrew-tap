@@ -3,7 +3,7 @@ class PeripheryMcpServer < Formula
   homepage "https://github.com/zyntx-lab/periphery-mcp-server"
   url "https://github.com/zyntx-lab/periphery-mcp-server/releases/download/v1.0.0/periphery-mcp-server"
   version "1.0.0"
-  sha256 "f8f53312cb87641e1cd0520398eae4e494e7ce4a1edca1cb559692ae09782a6a"
+  sha256 "81b385ebd21b10b2b8eeeafdbf110eac48023b71987acf74e3a88546652dc37e"
   license "MIT"
 
   depends_on :macos
